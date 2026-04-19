@@ -1,0 +1,22 @@
+# WordPress Core
+wp-admin/
+wp-includes/
+wp-*.php
+index.php
+xmlrpc.php
+license.txt
+readme.html
+
+# Uploads & Caches
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+
+# Config
+wp-config.php
+wp-config-sample.php
+
+# System
+.DS_Store
+*.log
+.env
